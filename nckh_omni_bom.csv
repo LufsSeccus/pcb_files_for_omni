@@ -1,0 +1,37 @@
+Item,Qty,References,Part to buy,Package,KiCad value,KiCad footprint,Notes
+1,2,"C1, C10","1uF ceramic X7R, 16V+",1206,1uF,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,
+2,8,"C2, C4, C5, C6, C8, C11, C12, C41","100nF ceramic X7R, 16V+",1206,100nF,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,
+3,1,C3,"10uF tantalum, 10V+",EIA 6032-28 (C case),10uF(taanlum),Capacitor_Tantalum_SMD:CP_EIA-6032-28_Kemet-C_HandSolder,Polarised
+4,1,C9,"100uF electrolytic, 50V",SMD 8x10 mm,100uF 50V,Capacitor_SMD:CP_Elec_8x10,Polarised
+5,1,C13,"10uF ceramic X7R/X5R, 50V",1206,10uF 50V,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,Must be 50V: battery side
+6,1,C14,"22uF ceramic, 10V+",1206,22uF,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,
+7,1,C20,"22nF ceramic X7R, 16V+",1206,22nF,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,
+8,1,C22,"10nF ceramic X7R, 50V",1206,10nF,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,50V recommended: battery side
+9,2,"C23, C25","100nF ceramic X7R, 50V",1206,100nF 50V,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,Must be 50V: battery side
+10,1,C24,"100uF ceramic X5R, 10V",1206,100uF,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,
+11,1,C26,"220uF electrolytic low-ESR, 10V",SMD 6.3 mm,220uF 10V,Capacitor_SMD:CP_Elec_6.3x5.4,Polarised; max about 8 mm tall
+12,1,C42,"22uF tantalum, 10V+",EIA 6032-28 (C case),22uF tant,Capacitor_Tantalum_SMD:CP_EIA-6032-28_Kemet-C_HandSolder,Polarised
+13,1,C43,"10uF ceramic, 10V+",1206,10uF,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,
+14,2,"D1, D3",LED,0805,LED,LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,Any colour
+15,1,D4,LED,0805,LED,LED_SMD:LED_0805_2012Metric,Any colour
+16,1,D6,LED,1206,LED,LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder,Any colour
+17,1,D5,"B360A-13-F, 3A 60V Schottky (Diodes Inc.)",SMA / DO-214AC,B360A-13-F,Diode_SMD:D_SMA_Handsoldering,LCSC C94193
+18,1,D7,BZT52C10S 10V zener,SOD-323,BZT52C10S-7-F,Diode_SMD:D_SOD-323_HandSoldering,
+19,4,"J1, J2, J3, J4","JST XH 6-pin vertical, B6B-XH-A",THT 2.50 mm,Conn_01x06,Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical,
+20,1,J5,BNO080/BNO085 module on 1x10 2.54 mm female header,THT,Conn_01x10_Pin,Sensor_Moudles:BNO080,
+21,1,J6,DC barrel jack,THT,Barrel_Jack,Connector_BarrelJack:BarrelJack_Horizontal,CHECK: rated for 24V and your current
+22,2,"J7, J8","JST XH 4-pin vertical, B4B-XH-A",THT 2.50 mm,Conn_01x04,Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,
+23,1,J10,Pin header 1x03,THT 2.54 mm,ESP32_UART,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,
+24,1,L1,"Bourns SRP1050WA-680M, 68uH, Isat 4.8A, Irms 3.5A",11 x 10 x 5.1 mm SMD,68uH SRP1050WA-680M,Inductor_SMD:L_Bourns_SRP1050WA,Not SRP1050WA-6R8M (that is 6.8uH)
+25,1,Q3,AO3401A P-MOSFET,SOT-23,AO3401A,Package_TO_SOT_SMD:TSOT-23_HandSoldering,30V limit
+26,1,R2,330R,0603,330R,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,
+27,3,"R8, R13, R14",10K,0603,10K,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,
+28,2,"R9, R15",220R,0603,220R,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,
+29,1,R12,100K,0603,100K,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,
+30,1,Stm32H723ZGT1,"STM32H723ZGT6 dev board on 2x 2x30 2.54 mm female headers, 8.5 mm+ tall",THT,U1,STM32_ DEV_BOARDS:Stm32H723ZGT6,
+31,2,"SW1, SW2",Tactile switch TL3342,SMD,SW_Push,Button_Switch_SMD:SW_SPST_TL3342,
+32,1,SW4,SPDT slide switch PCM12,SMD,SW_SPDT,Button_Switch_SMD:SW_SPDT_PCM12,CHECK: rated for 24V and your current
+33,1,U2,ESP32-WROOM-32 module,SMD module,ESP32-WROOM-32,RF_Module:ESP32-WROOM-32,
+34,1,U3,RT9193-33GB 3.3V 300mA LDO,SOT-23-5,RT9193-33GB,Package_TO_SOT_SMD:SOT-23-5_HandSoldering,
+35,1,U6,XL1509-5.0E1 5V 2A buck,SOIC-8,XL1509-5.0,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,"Must be 5.0, not ADJ. LCSC C61063"
+36,1,U7,AMS1117-3.3 1A LDO,SOT-223,AMS1117-3.3,Package_TO_SOT_SMD:SOT-223-3_TabPin2,

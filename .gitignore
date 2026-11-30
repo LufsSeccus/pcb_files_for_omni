@@ -1,0 +1,7 @@
+.history/
+*.lck
+*.kicad_prl
+*-bak
+*-backups/
+fp-info-cache*
+_autosave-*
