@@ -5,7 +5,7 @@
       "Application": "Pcbnew",
       "Version": "10.0.8-10.0.8~ubuntu24.04.1"
     },
-    "CreationDate": "2026-11-30T18:33:27+07:00"
+    "CreationDate": "2026-11-30T18:43:32+07:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -82,7 +82,7 @@
   "MaterialStackup": [
     {
       "Type": "Legend",
-      "Color": "Black",
+      "Color": "White",
       "Name": "Top Silk Screen"
     },
     {
@@ -91,7 +91,7 @@
     },
     {
       "Type": "SolderMask",
-      "Color": "Black",
+      "Color": "R80G0B80",
       "Thickness": 0.01,
       "Name": "Top Solder Mask"
     },
@@ -114,7 +114,7 @@
     },
     {
       "Type": "SolderMask",
-      "Color": "Black",
+      "Color": "R80G0B80",
       "Thickness": 0.01,
       "Name": "Bottom Solder Mask"
     },
