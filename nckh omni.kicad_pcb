@@ -37,14 +37,14 @@
 		(stackup
 			(layer "F.SilkS"
 				(type "Top Silk Screen")
-				(color "Black")
+				(color "White")
 			)
 			(layer "F.Paste"
 				(type "Top Solder Paste")
 			)
 			(layer "F.Mask"
 				(type "Top Solder Mask")
-				(color "Black")
+				(color "Purple")
 				(thickness 0.01)
 			)
 			(layer "F.Cu"
@@ -64,7 +64,7 @@
 			)
 			(layer "B.Mask"
 				(type "Bottom Solder Mask")
-				(color "Black")
+				(color "Purple")
 				(thickness 0.01)
 			)
 			(layer "B.Paste"
@@ -6289,7 +6289,7 @@
 				)
 			)
 		)
-		(property "Value" "22uF tant"
+		(property "Value" "10uF tant"
 			(at 0 2.55 0)
 			(layer "F.Fab")
 			(uuid "c966fa48-47e6-416e-8f9f-c6767e5b5c32")
@@ -8773,7 +8773,7 @@
 				)
 			)
 		)
-		(property "Value" "B360A-13-F"
+		(property "Value" "SS36"
 			(at 0 2.600001 270)
 			(layer "F.Fab")
 			(uuid "63964465-f76a-4505-b08b-97844793824c")
@@ -9048,7 +9048,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF 50V"
+		(property "Value" "22uF 50V"
 			(at 0.0885 1.524 0)
 			(layer "F.Fab")
 			(uuid "551f4738-19ee-46a9-884e-307760e40802")
@@ -9633,7 +9633,7 @@
 				)
 			)
 		)
-		(property "Value" "220uF 10V"
+		(property "Value" "100uF 10V"
 			(at 0 4.35 0)
 			(layer "F.Fab")
 			(uuid "972fe2d1-3fbd-4d2f-bb59-9c73dff9fbc5")
@@ -11009,7 +11009,7 @@
 				)
 			)
 		)
-		(property "Value" "100K"
+		(property "Value" "10K"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "44b401ac-708d-4237-89ef-447078aab345")
@@ -11449,7 +11449,7 @@
 				)
 			)
 		)
-		(property "Value" "BZT52C10S-7-F"
+		(property "Value" "3V3 zener"
 			(at 0.1 1.9 0)
 			(layer "F.Fab")
 			(uuid "15aa42e2-c789-4007-a57f-826f3ad66c26")
@@ -11925,7 +11925,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF(taanlum)"
+		(property "Value" "10uF tant"
 			(at 0 2.55 90)
 			(layer "F.Fab")
 			(uuid "3fe8df63-59d3-4e7d-92f5-9f175c2b9619")
